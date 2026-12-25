@@ -6,7 +6,7 @@
 * [**GitHub**](https://github.com/BeanstalkFarms)
 * [**Beanstalk State Space**](https://bean.money/beanstalk-state-space.pdf)
 * [Blog](https://bean.money/blog)
-* [Bug Bounty Program](https://immunefi.com/bounty/beanstalk/)
+* [Sherlock Bug Bounty Program](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
 
 ### Development
 
@@ -56,12 +56,12 @@
 * [**Beanstalk Notion**](https://community.bean.money/)
   * [Recordings](https://community.bean.money/recordings)
   * [Past Community Grants](https://community.bean.money/community-grants)
-  * [Bug Reports](https://community.bean.money/bug-reports)
+  * [Bug Report Archive](https://community.bean.money/bug-reports)
   * [BCM Verification](https://community.bean.money/bcm-verification)
 
 ### Security
 
-* [**Immunefi Bug Bounty Program**](https://immunefi.com/bounty/beanstalk)
+* [**Sherlock Bug Bounty Program**](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
 * [**Beanstalk Audits Repo**](https://github.com/BeanstalkFarms/Beanstalk-Audits)
 
 ### Governance
@@ -70,7 +70,7 @@
 * [**Beanstalk DAO Snapshot**](https://snapshot.org/#/beanstalkdao.eth)
 * [Beanstalk Farms Snapshot](https://snapshot.org/#/beanstalkfarms.eth)
 * [Beanstalk Farms Budget Snapshot](https://snapshot.org/#/beanstalkfarmsbudget.eth)
-* [Beanstalk Bug Bounty Snapshot](https://snapshot.org/#/beanstalkbugbounty.eth)
+* [Beanstalk Bug Bounty Snapshot (archive)](https://snapshot.org/#/beanstalkbugbounty.eth)
 * [BeaNFT DAO Snapshot](https://snapshot.org/#/beanft.eth)
 
 ### Social
