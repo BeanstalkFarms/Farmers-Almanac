@@ -8,14 +8,14 @@ The exact beginning of each Season may vary as Seasons do not begin until the `g
 
 Beanstalk covers the cost of calling the `gm` function by awarding the sender of an accepted `gm` function call with newly minted Beans. To encourage regular `gm` function calls even during periods of congestion on Arbitrum while minimizing cost, the award for successfully calling the `gm` function starts at 1 Bean and compounds 1.0201% every additional 2 seconds for 300 seconds.
 
-Upon acceptance of the `gm` call, the Sun:
+When Beanstalk accepts a `gm` call, the Sun takes the following steps.
 
-1. Increments the Season number;
-2. Calculates deltaB, the sum of the time-weighted average shortages or excesses Beans across liquidity pools on the [Minting Whitelist](../protocol/glossary.md#minting-whitelist);
-3. [Changes the Maximum Temperature](../peg-maintenance/temperature.md) if necessary and checks for [Flood](../peg-maintenance/flood.md);
-4. Changes the [Crop Ratio](../peg-maintenance/crop-ratio.md) (and updates the Gauge Points of each whitelisted asset);
-5. Sets the initial[ Soil supply](../peg-maintenance/overview.md#soil-supply);
-6. [Mints Beans](../peg-maintenance/overview.md#bean-supply) if necessary; and
+1. Increments the Season number.
+2. Attempts to sync each whitelisted Well before taking its observation and calculates deltaB from the time-weighted average shortages or excesses of Beans across pools on the [Minting Whitelist](../protocol/glossary.md#minting-whitelist).
+3. [Changes the Maximum Temperature](../peg-maintenance/temperature.md) if necessary and checks for [Flood](../peg-maintenance/flood.md).
+4. Adjusts the [Crop Ratio](../peg-maintenance/crop-ratio.md) and updates the [Seed Gauge](silo/seed-gauge-system.md) when qualifying LP Deposits and required USD prices are available.
+5. Sets the initial [Soil supply](../peg-maintenance/overview.md#soil-supply).
+6. [Mints Beans](../peg-maintenance/overview.md#bean-supply) if necessary.
 7. Awards Beans to the address that successfully called the `gm` function.
 
 ### Minting Whitelist
@@ -24,7 +24,7 @@ To be included in the calculation of [deltaB](../protocol/glossary.md#deltab), a
 
 Additional liquidity pools may be added to the Minting Whitelist via [Beanstalk governance](../governance/beanstalk/). In order for a liquidity pool to be added to the Minting Whitelist, Beanstalk requires:
 
-1. The pool address; and
+1. The pool address.
 2. A function to calculate the liquidity and time weighted average shortage or excess of Beans in the pool.
 
 #### Current Minting Whitelist
