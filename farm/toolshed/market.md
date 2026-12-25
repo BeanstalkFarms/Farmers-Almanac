@@ -39,7 +39,7 @@ The number of Pods that can Harvest before the expiration of the Listing. Settin
 
 A Pod Listing can be Cancelled at any time until it is entirely Filled. Plots can only be Listed in a single Pod Listing at a time. Pod Listings are automatically Cancelled if the owner of the Plot transfers or re-Lists any Pods in the Plot.
 
-A Pod Listing can be entirely or partially Filled at any time by a buyer. If the Pod Listing is partially Filled, the rest of the Pod Listing remains Listed.
+A buyer can Fill a Pod Listing in full or in part. After a partial Fill, the Listing stays open only if the remaining Pods meet the minimum Fill. Otherwise, Beanstalk cancels the remainder and the seller keeps the unsold Pods.
 
 ### **Pod Orders**
 
@@ -65,4 +65,4 @@ _3. Maximum place in the Pod Line_
 
 A Pod Order with a maximum place in the Pod Line of 140.0M could be Filled by any Pods with a position in the Pod Line of 140.0M or earlier. In general, Pods closer to the front of the Pod Line are more valuable, as they become Harvestable for Beans sooner due to the FIFO Harvest schedule.
 
-A Pod Order can be Cancelled at any time until it is Filled. To facilitate instant clearance, Beans are locked in a Pod Order until it is entirely Filled or Cancelled. If the Pod Order is partially Filled, the rest of the Pod Order remains Listed.
+Beans are locked until a Pod Order is Filled or Cancelled. A buyer can cancel the open amount at any time. After a partial Fill, the Order stays open only if the remaining Beans can fund a minimum Fill. Otherwise, Beanstalk cancels the remainder and refunds the unused Beans to the buyer’s [Internal Balance](../../protocol/asset-states.md#balances).
