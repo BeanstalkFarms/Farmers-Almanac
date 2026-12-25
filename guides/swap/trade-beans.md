@@ -2,6 +2,12 @@
 
 Beans can be bought and sold on the [Swap](https://app.bean.money/#/swap) page. To transfer between Farm and Circulating balances, see [Transfer Farm Balance](transfer-balances.md).
 
+### Request for Fill
+
+For Bean and wstETH, you can sign a Request for Fill (RFF) as an alternative to an ordinary swap. The [estimate](https://github.com/BeanstalkFarms/Beanstalk/pull/1206) uses the combined reserves of the BEAN:wstETH Well and the RFF multisig. The minimum output is 99% of the estimate and scales with the amount filled. Check your balance and approval before signing. Execution can be partial and is not guaranteed.
+
+### Swap
+
 1. Make sure you are on [app.bean.money](https://app.bean.money/) and [connect your wallet](../getting-started/connect-wallet.md).
 2. Select “More” then “Swap” to navigate to the [Swap](https://app.bean.money/#/swap) page.
 3. In the first field select the input token, or the asset you would like to sell. The dropdown menu will show each available input token and your total [Farm Balance](../../protocol/glossary.md#farm-assets) and [Circulating Balance](../../protocol/glossary.md#circulating-beans).
