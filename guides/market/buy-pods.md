@@ -33,7 +33,7 @@ Pods can be exchanged in a trustless fashion on the Pod Market. Read the [Pod Ma
 3. Select “Create New”. “Order” is selected by default, allowing you to create a Pod Order.
    * “Max Place in Line” is the maximum [Place in Line](../../protocol/glossary.md#pod-line) at which you are willing to buy Pods at the specified price. Any Pods at a lower Place in Line than the maximum Place in Line will be eligible to Fill the Pod Order.
    * “Price per Pod” is how much you will pay for each Pod, denominated in Beans.
-   * “Order using” specifies the amount and the asset to be used to buy Pods. This amount will be locked in the Pod Order to allow for instant settlement. Pod Orders may be partially filled.
+   * “Order using” specifies the amount and the asset to be used to buy Pods. This amount will be locked in the Pod Order to allow for instant settlement. After a partial Fill, the Order stays open only if the remaining Beans can fund a minimum Fill. Otherwise, Beanstalk cancels the remainder and returns unused Beans to your [Internal Balance](../../protocol/asset-states.md#balances).
 4. A transaction preview will appear below the inputs. Select the “Transaction Details” dropdown to review each step of the transaction.
 5. You may select a slippage tolerance by selecting the gear icon. The default slippage tolerance is 0.1%.
 6. If you are buying Pods with ETH or have previously approved the asset being spent, skip to Step 8. For all other assets, select “Approve \[Token]”. This allows the Beanstalk contract to spend the asset, but does not create the Pod Order yet.

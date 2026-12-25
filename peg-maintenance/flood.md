@@ -4,7 +4,11 @@ Beanstalk sells newly minted Beans on the open market during long run increases 
 
 At the beginning of a [Season](../farm/sun.md), if it is currently Raining (the previous Season P > 1), and the [Pod Rate](overview.md#debt-level) is less than 5%, it Floods at the beginning of the next Season.
 
-At the beginning of a Season during a Flood, Beanstalk mints additional Beans and sells them directly in pools on the Flood Whitelist with the highest shortage of Beans at the end of the previous Season. Liquidity pools can be added to and removed from the Flood Whitelist via [Beanstalk governance](../governance/beanstalk/). Proceeds from the sale are distributed to Stalkholders at the beginning of Season in proportion to their Stalk holdings when it began to Rain. At the beginning of each Season in which it Floods, up to 0.1% of the Bean supply worth of Pods that grew from Beans Sown before it began to Rain Ripen and become Harvestable.
+During a Flood, Beanstalk mints and sells additional Beans in eligible Wells. For each Well, it uses the smallest allocation calculated from current reserves, the prior Season’s time-weighted deltaB and the Pump’s capped reserves. A missing required USD price defers Well sales. Pools can be added to or removed from the Flood Whitelist via [Beanstalk governance](../governance/beanstalk/).
+
+Each Farmer’s share of the proceeds (Plenty) depends on the Roots active when Rain began. This includes eligible Roots that matured before the Farmer could Mow. Accrued Plenty remains claimable after a Well leaves the whitelist and is included when claiming all Plenty.
+
+The Field portion can proceed even if Well sales are deferred. Each Season in which it Floods, up to 0.1% of the Bean supply worth of Pods from Beans Sown before Rain began Ripen and become Harvestable. See [EBIP-26, Section 8](https://github.com/BeanstalkFarms/Beanstalk/issues/1210).
 
 #### Current Flood Whitelist
 

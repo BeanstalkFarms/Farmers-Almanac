@@ -4,28 +4,30 @@ Conversions within the [Silo](../farm/silo/) between Bean and LP Deposits serve 
 
 Conversions from one Deposited asset to another are permissioned by a Convert Whitelist. Conversions can be added or removed from the Convert Whitelist via [Beanstalk governance](broken-reference/).
 
-When the Bean price is above peg (_i.e._, [deltaB](../protocol/glossary.md#deltab) is positive), Deposited Beans may be Converted to Deposited LP tokens while retaining grown Stalk from Seeds. This Conversion allows the Silo Member to add Beans to liquidity pools, which has the practical effect of selling Beans above peg. In doing so, Beanstalk incentivizes Stalkholders to grow liquidity for Beans at the expense of additional Bean mints, as the Bean price is decreased back towards peg.
+When a Well is above peg ([deltaB](../protocol/glossary.md#deltab) is positive), a Farmer can Convert Deposited Beans into LP tokens. Adding Beans to the Well moves the price down toward peg.
 
-When the Bean price is below peg (_i.e._, deltaB is negative), Deposited LP tokens may be Converted to Deposited Beans without forfeiting grown Stalk from Seeds or any Stalk due to LP impermanent loss. This Conversion allows Stalkholders to remove excess Beans from liquidity pools and increase the price back towards peg without leaving the Silo, minimizing debt issuance.
+When a Well is below peg (deltaB is negative), a Farmer can Convert Deposited LP tokens into Beans. Removing Beans from the Well moves the price up toward peg. Both directions are subject to [capacity](#convert-capacity) and [limits on retained BDV and Grown Stalk](#stalk-penalty).
 
-Unripe Beans are also convertible to Unripe BEAN:ETH LP, and vice versa, in a similar fashion. See the [Unripe Assets](../farm/barn.md#unripe-assets) section of the [Barn](../farm/barn.md) page for more info.
+[EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) reopened Conversions between [Unripe Beans and Unripe BEAN:wstETH LP](../farm/barn.md#unripe-assets) after the pause under EBIP-25. Farmers can Convert Unripe Beans to Unripe LP above peg and back below peg. The Pump’s capped reserves must agree with the direction, and the Convert must fit within available capacity.
+
+The underlying trade must return at least 99% of its marginal value at **each** of three pre-trade prices. Beanstalk calculates them from the Well’s current reserves and the Pump’s capped and moving-average reserves. Each observation must contain at least 1,000 Beans. A missing price or a failed check causes the Convert to revert. Beanstalk burns input tokens in proportion to backing used, rounded up, and issues output tokens in proportion to backing received, rounded down.
 
 ### Convert Whitelist
 
-In order for a Farmer to be able to Convert a Deposited asset to another, that Conversion must be on the Convert Whitelist.
+A Deposit must finish Germination before it can be Converted. The table lists direct routes. See [Generalized Convert](#generalized-convert) for LP-to-LP and other Pipeline routes.
 
 Additional Conversions may be added to the Convert Whitelist via [Beanstalk governance](../governance/beanstalk/). In order for a Conversion to be added to the Convert Whitelist, Beanstalk requires:
 
 1. The From token address;
 2. The To token address;
 3. Conditions under which the From token can be converted to the To token; and
-4. A function to determine the number of To tokens received for Converting a given number of From tokens (see [Section 14.4 in the whitepaper](https://bean.money/beanstalk.pdf#subsection.14.4) for complete formulas).
+4. A function that determines the amount of the To token received for a given amount of the From token.
 
 #### Current Convert Whitelist
 
-<table><thead><tr><th width="217.33333333333331">From token</th><th width="219">To token</th><th>Conditions</th></tr></thead><tbody><tr><td>Any token on the Deposit Whitelist*</td><td>The same token as From token</td><td>Anytime</td></tr><tr><td>Unripe token</td><td>Underlying token</td><td>Anytime</td></tr><tr><td>Unripe Bean</td><td>Unripe BEAN:wstETH LP</td><td>deltaB in the BEAN:wstETH Well > 0</td></tr><tr><td>Unripe BEAN:wstETH LP</td><td>Unripe Bean</td><td>deltaB in the BEAN:wstETH Well &#x3C; 0</td></tr><tr><td>Bean</td><td>Whitelisted Well LP token</td><td>deltaB in the given Well > 0</td></tr><tr><td>Whitelisted Well LP token</td><td>Bean</td><td>deltaB in the given Well &#x3C; 0</td></tr></tbody></table>
+<table><thead><tr><th width="217.33333333333331">From token</th><th width="219">To token</th><th>Conditions</th></tr></thead><tbody><tr><td>Any token on the Deposit Whitelist*</td><td>The same token as From token</td><td>After Germination</td></tr><tr><td>Unripe token</td><td>Underlying token</td><td>After Germination</td></tr><tr><td>Unripe Bean</td><td>Unripe BEAN:wstETH LP</td><td>deltaB in the BEAN:wstETH Well > 0, subject to the Unripe checks above</td></tr><tr><td>Unripe BEAN:wstETH LP</td><td>Unripe Bean</td><td>deltaB in the BEAN:wstETH Well &#x3C; 0, subject to the Unripe checks above</td></tr><tr><td>Bean</td><td>Whitelisted Well LP token</td><td>deltaB in the given Well > 0 and sufficient capacity</td></tr><tr><td>Whitelisted Well LP token</td><td>Bean</td><td>deltaB in the given Well &#x3C; 0 and sufficient capacity</td></tr></tbody></table>
 
-\*Any token on the [Deposit Whitelist](../farm/silo/#deposit-whitelist) can be Converted to the same token in order to allow Stalkholders to update the BDV of their LP tokens when their BDV increases due to impermanent loss.
+\*After Germination, a same-token Convert can update recorded BDV when an LP Deposit gains value. Anyone can lower the BDV of a single eligible Deposit through an Anti λ → λ Convert. An Unripe Deposit retains its original Stem, loses Grown Stalk proportionally and can be Enrooted by its holder if its BDV rises later.
 
 #### Performance
 
@@ -35,16 +37,18 @@ Convert functionality was first added in [BIP-7](https://github.com/BeanstalkFar
 
 ### Generalized Convert
 
-With the introduction of Generalized Convert in [BIP-50](https://bean.money/bip-50), which supports LP token -> LP token Converts as well as Converts against peg (with an associated Stalk penalty). A per-block Convert cap mechanism protects against flash loan attacks.
+[BIP-50](https://bean.money/bip-50) introduced Pipeline Converts. These allow Farmers to move between LP Deposits or Convert against peg. Review the quoted Grown Stalk before confirming.
 
 #### Stalk Penalty
 
-Generalized Convert introduced the ability to Convert against peg and a Stalk penalty for doing so. The penalty applies a 100% reduction in Grown Stalk of the Converted Deposit based on the amount that was Converted against peg.
+A Pipeline Convert can lose Grown Stalk on the portion that moves against peg or exceeds available capacity. The legacy contract route permits a loss of up to 100% of Grown Stalk. Farmers can specify a smaller maximum loss. The app applies the chosen tolerance to the quoted Grown Stalk retained. A Convert that exceeds its loss limit reverts.
 
-> For example, if 20 BDV is Converted, and only 10 of the BDV Converted is against peg, then 50% of the Grown Stalk associated with Deposit will be burned. No penalty is applied if the Convert brings the cumulative deltaB closer to 0.
+For a direct Ripe Bean-to-LP or LP-to-Bean Convert, Beanstalk compares marginal output immediately before the trade with marginal output at the Pump’s capped reserves. If the shortfall exceeds 1%, the **full shortfall** reduces both input BDV and Grown Stalk carried forward. This comparison excludes the Convert’s own price impact.
+
+A direct Convert can carry forward up to 0.5% above the higher of the retained input’s recorded and current BDV. A Pipeline Convert uses the recorded input BDV as its limit. Excess value goes into a separate Germinating Deposit, subject to rounding. Only eligible value that carries over and stays active keeps its Rain Roots. These protocol limits apply independently of the slippage tolerance in the form.
 
 #### Convert Capacity
 
-To prevent flash loan attacks that allow Converting against peg without incurring the Stalk penalty, a Convert capacity mechanism was introduced.
+Beanstalk tracks movement toward peg in each direction for individual Wells and across Wells. Capacity recovers gradually across blocks as the Pump’s capped reserves reflect price changes. Records older than four hours no longer count. Offsetting movements between Wells count in the same second. Only the unmatched effect persists afterward.
 
-Every Convert updates the amount of BDV Converted per block on a per Well and overall basis. The total capacity available before a penalty applies is based on deltaB for each corresponding Well and the overall deltaB.
+Direct Well Converts, including Unripe routes, revert if a capacity penalty would apply. A Pipeline Convert can proceed with a loss of Grown Stalk within the selected limit. See [EBIP-26, Sections 1–4](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) for the current rules.

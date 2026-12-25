@@ -18,11 +18,13 @@ The Seed Gauge System enables Beanstalk to target an amount of Grown Stalk per B
 
 Gauge Points determine how the Grown Stalk issued in a Season should be distributed between whitelisted LP tokens. Only whitelisted LP tokens have Gauge Points.&#x20;
 
-Every Season, Beanstalk calculates the new amount of Gauge Points an LP token should have by calling each whitelisted LP token's Gauge Point function. Currently all whitelisted LP tokens use the same Gauge Point function that increases or decreases the Gauge Points based on whether the current Deposited BDV is lower or higher than optimal.
+When the Gauge updates, Beanstalk calculates the new amount of Gauge Points an LP token should have by calling each whitelisted LP token's Gauge Point function. Currently all whitelisted LP tokens use the same Gauge Point function that increases or decreases the Gauge Points based on whether the current Deposited BDV is lower or higher than optimal.
 
 ### **Crop Ratio**
 
-Gauge Points per BDV is the amount of Gauge Points allocated to a whitelisted LP token divided by the total BDV of that LP token Deposited in the Silo. The whitelisted LP token with the largest Gauge Points per BDV is used to determine the distribution of Grown Stalk to Beans in the Silo in order to ensure that at least 1 LP token always receives at least as much Grown Stalk as Deposited Beans. Ensuring that 1 whitelisted LP token (_i.e._, the LP token with the highest Gauge Points per BDV) is always allocated at least as many Seeds as Beans ensures that Beanstalk never incentivizes holding Beans over providing liquidity.
+The Max LP token is the eligible whitelisted LP token with the most Gauge Points per BDV. It sets the reference for the Seed rate on Deposited Beans. An LP token needs **at least 1,000 non-Germinating BDV across the Silo** to qualify. An individual Deposit can be smaller.
+
+Below that threshold, the Gauge counts the LP token’s Deposited BDV and Gauge Points per BDV as zero. Its Gauge Points can still change and count toward the total. Beanstalk skips the Gauge update if no LP token qualifies or a required USD price is unavailable. If the maximum Gauge Points per BDV is zero, existing Seed rates remain in effect. See [EBIP-26, Section 7](https://github.com/BeanstalkFarms/Beanstalk/issues/1210).
 
 The Crop Scalar ($$L$$) is a scalar between 0 and 1 that is adjusted by the peg maintenance mechanism. The Crop Ratio has a minimum ($$Y$$) and maximum value ($$Z$$). Currently, $$Y$$ and $$Z$$ are set to 1:2 (_i.e._, 50%) and 1:1 (_i.e._, 100%), respectively.&#x20;
 

@@ -20,7 +20,11 @@ For guides on interacting with the Barn through the Beanstalk UI, go [here](../g
 
 Fertilizer is a semi-fungible limited debt issuance to recapitalize $77M in stolen liquidity.
 
-At the beginning of the Barn Raise, there was 77M Available Fertilizer. Available Fertilizer is the number of Fertilizer that can be bought from Beanstalk in exchange for 1 USD worth of wstETH each. Fertilizer becomes Active when it is bought, at which point the ERC-1155 Fertilizer token is minted.
+The Barn Raise began with 77M Available Fertilizer. Available Fertilizer is the amount remaining for sale. Each whole dollar of wstETH contributed can buy **up to one Fertilizer**. The gross purchase must fit within the remaining recapitalization target. Upon purchase, Beanstalk mints Active Fertilizer as an ERC-1155 token.
+
+Beanstalk compares the LP tokens received with the liquidity the same payment would buy at the lowest recent Bean price in wstETH. The reference uses the Pump’s capped and moving-average reserves and available averages from the last 12 Seasons. If the equivalent wstETH value falls short by more than 1%, Beanstalk issues less Fertilizer and credits the adjusted amount toward recapitalization.
+
+For example, if the liquidity received represents 89.1% of the wstETH paid at the reference price, a $1,000 purchase yields 900 Fertilizer. Check the quote before confirming. A buyer can set minimums for both Fertilizer and LP tokens. The purchase reverts if either minimum is missed. See [EBIP-26, Section 9](https://github.com/BeanstalkFarms/Beanstalk/issues/1210).
 
 Active Fertilizer comes with an associated number of Sprouts. Sprouts represent the debt left to be repaid to Active Fertilizer holders. Fertilizer becomes Used after all of its associated Sprouts are Fertilized into Rinsable Sprouts that can be Rinsed (redeemed) for 1 Bean each.
 
@@ -78,6 +82,6 @@ Because Available Fertilizer is a function of how much non-Bean liquidity still 
 
 ### **Revitalized Assets**
 
-Upon Replant, Silo Members in the block prior to the exploit received a portion of their Stalk and Seeds based on the percentage of Fertilizer sold prior to Replant. As the BDV of Unripe assets increases, additional Stalk and Seeds become Revitalized and can be Enrooted. Revitalized Stalk and Seeds start earning Bean seigniorage and Grown Stalk, respectively, upon being Enrooted.
+Upon Replant, Silo Members in the block prior to the exploit received a portion of their Stalk and Seeds based on the percentage of Fertilizer sold prior to Replant. As the BDV of Unripe assets increases, additional Stalk and Seeds become Revitalized and can be Enrooted. Revitalized Stalk and Seeds start earning Bean seigniorage and Grown Stalk, respectively, upon being Enrooted. Only the holder can Enroot an Unripe Deposit, and only after Germination.
 
 > If 20% of total Fertilizer has sold before Replant, a Silo Member receives 20% of their Stalk, Seed and Plantable Seed balances at the time of the Replant. As an example, if the percentage of Fertilizer sold increases by 5%, the additional 5% is distributed to the Silo Member in the form of Revitalized Stalk and Seeds. Once Enrooted, a Silo Member brings their balances to 25% of their pre-exploit Stalk and Seed balances, independent of any Stalk or Seeds they may have earned since Replant.
