@@ -124,7 +124,7 @@ The component of the [Farm](glossary.md#farm) that facilitates interactions with
 
 ### **Earned Beans**
 
-Beans that have been paid to a [Silo Member](glossary.md#silo-members) since the last [Season](glossary.md#season) the Silo Member [Planted](glossary.md#plant) their [Plantable Seeds](glossary.md#plantable-seeds). Upon Plant, Earned Beans are [Deposited](glossary.md#deposit).
+Beans that have been paid to a [Silo Member](glossary.md#silo-members) since the last [Season](glossary.md#season) the Silo Member [Planted](glossary.md#plant) their [Plantable Seeds](glossary.md#plantable-seeds). Upon Plant, Earned Beans are [Deposited](glossary.md#deposit) and active immediately.
 
 ### **Earned Stalk**
 
@@ -136,7 +136,7 @@ An emergency proposal to change Beanstalk that is decided on and committed by th
 
 ### **Enroot**
 
-Adds [Revitalized Stalk](glossary.md#revitalized-stalk) and [Seeds](glossary.md#revitalized-seeds) to your [Stalk](glossary.md#stalk) and [Seed](glossary.md#seeds) balances, respectively.
+Adds [Revitalized Stalk](glossary.md#revitalized-stalk) and [Seeds](glossary.md#revitalized-seeds) to your [Stalk](glossary.md#stalk) and [Seed](glossary.md#seeds) balances, respectively. Only the holder can Enroot an Unripe Deposit, and only after Germination.
 
 ### **Farm**
 
@@ -156,7 +156,7 @@ Users of Beanstalk.
 
 ### **Fertilizer**
 
-An ERC-1155 token that Beanstalk mints in exchange for USDC. Fertilizer comes with [Sprouts](glossary.md#sprouts), which represent debt to be repaid by Beanstalk in the form of new Beans. Fertilizer has no fixed maturity. Fertilizer can be Available, Active or Used. Read more [here](../farm/barn.md#fertilizer).
+An ERC-1155 token that Beanstalk mints in exchange for wstETH. Each whole dollar of wstETH can buy up to one Fertilizer. A liquidity shortfall beyond the 1% tolerance reduces issuance. Fertilizer comes with [Sprouts](glossary.md#sprouts), which represent debt to be repaid by Beanstalk in the form of new Beans. Fertilizer has no fixed maturity. Fertilizer can be Available, Active or Used. Read more [here](../farm/barn.md#fertilizer).
 
 ### **Field**
 
@@ -248,7 +248,7 @@ A sandbox contract that can execute an arbitrary number of actions within the EV
 
 ### **Plant**
 
-Planting adds Plantable Seeds to your total [Seed](glossary.md#seeds) balance.
+Planting adds Plantable Seeds to your total [Seed](glossary.md#seeds) balance. The associated Earned Beans are active immediately.
 
 ### **Plantable Seeds**
 

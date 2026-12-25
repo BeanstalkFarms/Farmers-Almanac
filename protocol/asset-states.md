@@ -44,7 +44,7 @@ Pooled Beans that make up Ripe BEAN:wstETH.
 
 **Earned Beans**
 
-Beans that have been paid to a Silo Member since the last Season the Silo Member Planted their Plantable Seeds. Upon Plant, Earned Beans are Deposited in the current Season.
+Beans that have been paid to a Silo Member since the last Season the Silo Member Planted their Plantable Seeds. Planted Earned Beans are active immediately. Farmers can Transfer, Withdraw or Convert them, subject to the usual route limits.
 
 **Harvestable Pods**
 
@@ -77,7 +77,7 @@ Unripe assets can be in the following states, which are identical to the equival
 
 **Grown Stalk** is the Stalk earned from Seeds. Grown Stalk does not contribute to Stalk ownership until it is Mown. Mow can be called on its own, and it is also called at the beginning of any Silo interaction (Depositing, Withdrawing, Converting, etc.).
 
-**Revitalized Stalk** are Stalk that have vested for Unripe asset holders. Revitalized Stalk are minted as the BDV of Unripe assets increases. Revitalized Stalk does not contribute to Stalk ownership until Enrooted. See the [Revitalized Assets](../farm/barn.md#revitalized-assets) section of the [Barn](../farm/barn.md) page for more info.
+**Revitalized Stalk** are Stalk that have vested for Unripe asset holders. Revitalized Stalk are minted as the BDV of Unripe assets increases. Revitalized Stalk does not contribute to Stalk ownership until Enrooted. See the [Revitalized Assets](../farm/barn.md#revitalized-assets) section of the [Barn](../farm/barn.md) page for more info. Only the holder can Enroot an Unripe Deposit, and only after Germination.
 
 ### **Seed states**
 
