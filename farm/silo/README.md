@@ -39,7 +39,7 @@ Stalkholders can submit and vote on Beanstalk Improvement Proposals (BIPs). Stal
 
 #### Germination
 
-\*Stalk is rewarded to a Deposit 2 `gm` calls after Deposit. In the interim, new Deposits are considered Germinating. Germinating Deposits can be Withdrawn or Transferred, but cannot be Converted.
+\*Stalk is rewarded to an ordinary Deposit 2 `gm` calls after Deposit. In the interim, these Deposits are considered Germinating. Germinating Deposits can be Withdrawn or Transferred, but cannot be Converted.
 
 Germination adds flash loan and inter-block MEV manipulation resistance to the calculation of Deposited BDV (used by the Seed Gauge System). By preventing the accrual of Earned Beans for 1 full Season, Beanstalk further disincentivizes inorganic demand.
 
@@ -65,7 +65,7 @@ Deposits can be Withdrawn from the Silo at any time. Deposits can be Transferred
 
 ### **Convert**
 
-Conversions within the Silo between Bean and LP Deposits serve a major role in peg maintenance. LP Deposits can also be Converted to other LP Deposit types for a potential gain in Stalk and/or Seeds. Conversions from one Deposited asset to another are permissioned by a Convert Whitelist.&#x20;
+Conversions between Deposited Beans and LP tokens help maintain peg. Farmers can also move between eligible LP Deposits through Pipeline. A Convert may reduce the BDV or Grown Stalk carried forward. Excess value can appear as a separate Germinating Deposit.
 
 See [Convert](../../peg-maintenance/convert.md) section for more information.
 
@@ -75,13 +75,13 @@ See [Governance](../../governance/beanstalk/) section for more information.
 
 ### **Silo Rewards**
 
-**Earned Beans** are Beans that have been paid to a Silo Member since the last Season the Silo Member Planted their Plantable Seeds (defined below). Upon Plant, Earned Beans are Deposited in the current Season.
+**Earned Beans** are Beans that have been paid to a Silo Member since the last Season the Silo Member Planted their Plantable Seeds (defined below). Planted Earned Beans are active immediately. Farmers can Transfer, Withdraw or Convert them, subject to the usual route limits.
 
 **Earned Stalk** are Stalk earned from Earned Beans. Earned Stalk automatically contribute to Stalk ownership and do not require any action to claim them.
 
 **Grown Stalk** is the Stalk earned from Seeds. Grown Stalk does not contribute to Stalk ownership until it is Mown. Mow can be called on its own, and it is also called at the beginning of any Silo interaction (Depositing, Withdrawing, Converting, Planting, etc.).
 
-**Revitalized Stalk** are Stalk that have vested for Unripe asset holders. Revitalized Stalk are minted as the BDV of Unripe assets increases. Revitalized Stalk does not contribute to Stalk ownership until Enrooted. See the [Revitalized Assets](../barn.md#revitalized-assets) section of the [Barn](../barn.md) page for more info.
+**Revitalized Stalk** are Stalk that have vested for Unripe asset holders. Revitalized Stalk are minted as the BDV of Unripe assets increases. Revitalized Stalk does not contribute to Stalk ownership until Enrooted. See the [Revitalized Assets](../barn.md#revitalized-assets) section of the [Barn](../barn.md) page for more info. Only the holder can Enroot an Unripe Deposit, and only after Germination.
 
 ![](../../.gitbook/assets/stalk.png)
 
