@@ -1,4 +1,8 @@
-# BICM Dashboard
+# BICM Dashboard (archive)
+
+{% hint style="warning" %}
+**Historical record.** The process, balances and program terms below belong to the former Immunefi program. On December 9, 2026, the BICM transferred 2,314,136 Beans to the Beanstalk Sherlock Committee Multisig (BSCM) under [EBIP-24](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/blob/master/bip/ebip/ebip-24-migrate-bug-bounty-to-sherlock.md). Submit new reports through [Sherlock](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69).
+{% endhint %}
 
 The Beanstalk Immunefi Committee (BIC) has the exclusive ability to determine the categorization and payout of bug bounties in accordance with the bug bounty program structure approved by the DAO. BIC members serve as signers on the BICM. The BICM is deployed using Safe. Its m-of-n configuration is currently 4-of-7 on Arbitrum.
 
@@ -12,7 +16,7 @@ See [BIC Process](bic-process.md) for more information.
 
 ### **BICM Signers**
 
-The current BICM signers are as follows, in no particular order:
+The dashboard recorded the following BICM signers, in no particular order.
 
 * aloceros
 * Brean
@@ -46,7 +50,7 @@ Rotating members (to a backup member listed here) on the BIC requires a majority
 
 **Total to Immunefi**: 138,335 Beans (excluding the annual Immunefi subscription fee beginning after [BIP-41](https://arweave.net/uI\_aXutcoWvZajzcSoJOfJNeKCpJ8DcLuPPhR-8NOKk))
 
-**Remaining in Immunefi Vault**: 2,447,000 Beans
+**Historical Immunefi Vault balance**: 2,447,000 Beans
 
 **Bugs found**: 21
 

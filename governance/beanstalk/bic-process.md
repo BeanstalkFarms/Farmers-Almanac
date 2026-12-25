@@ -1,4 +1,8 @@
-# BIC Process
+# BIC Process (archive)
+
+{% hint style="warning" %}
+**Historical record.** The process, balances and program terms below belong to the former Immunefi program. On December 9, 2026, the BICM transferred 2,314,136 Beans to the Beanstalk Sherlock Committee Multisig (BSCM) under [EBIP-24](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/blob/master/bip/ebip/ebip-24-migrate-bug-bounty-to-sherlock.md). Submit new reports through [Sherlock](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69).
+{% endhint %}
 
 **This document can be found on Arweave** [**here**](https://bean.money/bic-process)**.**
 
@@ -10,7 +14,7 @@ You can read more about the current BIC Members and data on past Beans minted fo
 
 ## Immunefi Program
 
-You can read the full program and submit bug reports on the [Immunefi Bug Bounty Program](https://immunefi.com/bounty/beanstalk) page. The latest version of the program approved by the DAO can be found on Arweave [here](https://arweave.net/IHajdEOSH3UcCy4gEUaSiEqI17-pCHCl\_no3zbC8LPU).
+The former program terms approved by the DAO are archived on Arweave [here](https://arweave.net/IHajdEOSH3UcCy4gEUaSiEqI17-pCHCl\_no3zbC8LPU).
 
 In summary:
 
