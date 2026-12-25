@@ -23,6 +23,8 @@ Pods can be exchanged in a trustless fashion on the Pod Market. Read the [Pod Ma
    * If “Circulating Balance” was selected, the Beans will be in your wallet. Your Circulating Balance is also shown on the [Balances](https://app.bean.money/#/balances) page.
    * If “Farm Balance” was selected, the Beans will be shown on the [Balances](https://app.bean.money/#/balances) page.
 
+After a partial Fill, the Listing stays open only if the remaining Pods meet the minimum Fill. Otherwise, Beanstalk cancels the remainder. You keep any unsold Pods.
+
 ### Fill Pod Order <a href="#fill-pod-order" id="fill-pod-order"></a>
 
 1. Make sure you are on [app.bean.money](https://app.bean.money/) and [connect your wallet](../getting-started/connect-wallet.md).
