@@ -5,7 +5,7 @@ Assets on the [Deposit Whitelist](../../farm/silo/#deposit-whitelist) can be Dep
 * [Mow Grown Stalk](claim-rewards.md#mow)
 * [Plant Plantable Seeds](claim-rewards.md#plant)
 * [Enroot Revitalized Stalk and Seeds](claim-rewards.md#enroot)
-* [Claim all Silo Rewards](claim-rewards.md#undefined)
+* [Claim all Silo Rewards](claim-rewards.md#claim-all)
 * [Add Additional Transactions to Save Gas](claim-rewards.md#add-additional-transactions-to-save-gas)
 
 ### Mow
@@ -25,7 +25,7 @@ Note: The “Mow” function is called anytime a Farmer interacts with the Silo.
 
 ### Plant
 
-Planting [Plantable Seeds](../../protocol/glossary.md#plantable-seeds) adds them to your Seed balance, which determines how many Grown Stalk you receive each Season. Planting also Deposits your [Earned Beans](../../protocol/glossary.md#earned-beans) in the current Season. [Earned Stalk](../../protocol/glossary.md#earned-stalk) already contributes to your Stalk ownership and does not need to be claimed, but is claimed upon Plant.
+Planting [Plantable Seeds](../../protocol/glossary.md#plantable-seeds) adds them to your Seed balance, which determines how many Grown Stalk you receive each Season. Planting also Deposits your [Earned Beans](../../protocol/glossary.md#earned-beans). The Deposit is active immediately. You can Transfer, Withdraw or Convert it, subject to the usual route limits. [Earned Stalk](../../protocol/glossary.md#earned-stalk) already contributes to your Stalk ownership and does not need to be claimed, but is claimed upon Plant.
 
 1. Make sure you are on [app.bean.money](https://app.bean.money/) and [connect your wallet](../getting-started/connect-wallet.md).
 2. Navigate to the “Silo” page.
@@ -43,7 +43,7 @@ Planting [Plantable Seeds](../../protocol/glossary.md#plantable-seeds) adds them
 1. Make sure you are on [app.bean.money](https://app.bean.money/) and [connect your wallet](../getting-started/connect-wallet.md).
 2. Navigate to the “Silo” page.
 3. Select the green “Claim” button.
-   * Note: You must have Revitalized Stalk and Seeds in order to Enroot.
+   * You must hold the Unripe Deposit and have Revitalized Stalk or Seeds to claim. The Deposit must finish Germination before you can Enroot it.
 4. Select to Enroot your Revitalized Stalk and/or Revitalized Seeds.
 5. Select the green “Claim Rewards” button. An estimated transaction fee based on current gas costs is displayed below.
 6. Confirm the transaction in your wallet and your hardware wallet, if applicable. You should verify that the transaction is interacting with the [correct contract](../../protocol/contracts.md) before signing it.
