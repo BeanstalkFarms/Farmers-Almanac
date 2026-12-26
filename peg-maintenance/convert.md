@@ -2,7 +2,7 @@
 
 Conversions within the [Silo](../farm/silo/) between Bean and LP Deposits serve a major role in peg maintenance.
 
-Conversions from one Deposited asset to another are permissioned by a Convert Whitelist. Conversions can be added or removed from the Convert Whitelist via [Beanstalk governance](broken-reference/).
+Conversions from one Deposited asset to another are permissioned by a Convert Whitelist. Conversions can be added or removed from the Convert Whitelist via [Beanstalk governance](../governance/proposals.md).
 
 When a Well is above peg ([deltaB](../protocol/glossary.md#deltab) is positive), a Farmer can Convert Deposited Beans into LP tokens. Adding Beans to the Well moves the price down toward peg.
 

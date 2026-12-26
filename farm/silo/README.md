@@ -10,7 +10,7 @@ For guides on interacting with the Silo through the Beanstalk UI, go [here](../.
 
 To be Deposited into the Silo, an ERC-20 standard token must be on the Deposit Whitelist.
 
-Additional tokens may be added to the Deposit Whitelist via [Beanstalk governance](../broken-reference/). In order for a token to be added to the Deposit Whitelist, Beanstalk requires:
+Additional tokens may be added to the Deposit Whitelist via [Beanstalk governance](../../governance/proposals.md). In order for a token to be added to the Deposit Whitelist, Beanstalk requires:
 
 1. The token address;
 2. A function to calculate the Bean Denominated Value (BDV) of the token; and

@@ -7,7 +7,8 @@
 * [Farmers' Almanac](https://docs.bean.money/)
 * [\[WIP\] Technical Documentation](https://beanstalk.gitbook.io/beanstalk-protocol/overview/beanstalk)
 * [CoinGecko](https://www.coingecko.com/en/coins/bean)
-* [Immunefi Bug Bounty Program](https://immunefi.com/bounty/beanstalk)
+* [Sherlock Bug Bounty Program](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
+* [Former Immunefi program (archive)](../protocol/bug-bounty.md#former-immunefi-program)
 
 ### Analytics
 

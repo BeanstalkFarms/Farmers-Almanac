@@ -56,11 +56,11 @@ The multisig that custodies the Beanstalk Farms budget funds. Abbreviated as BFM
 
 ### Beanstalk Immunefi Committee (BIC) <a href="#beanstalk-immunefi-committee" id="beanstalk-immunefi-committee"></a>
 
-A committee to determine the categorization and payout of bug bounties in accordance with the bug bounty program. Read more [here](../governance/beanstalk/bic-process.md).
+The former committee that determined the categorization and payout of bug bounties under the Immunefi program. The program moved to [Sherlock](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69) with [EBIP-24](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/blob/master/bip/ebip/ebip-24-migrate-bug-bounty-to-sherlock.md). Read more in the [BIC Process archive](../governance/beanstalk/bic-process.md).
 
 ### Beanstalk Immunefi Responses **(BIR)** <a href="#beanstalk-immunefi-response" id="beanstalk-immunefi-response"></a>
 
-Responses to bug reports on Immunefi in accordance with the bug bounty program. Read more [here](../governance/proposals.md#bir).
+The BIC's former responses to bug reports on Immunefi. Read more in the [archived process](../governance/proposals.md#bir).
 
 ### **Beanstalk Improvement Proposal (BIP)** <a href="#beanstalk-improvement-proposal" id="beanstalk-improvement-proposal"></a>
 
