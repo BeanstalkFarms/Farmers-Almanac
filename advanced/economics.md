@@ -31,7 +31,7 @@ There are a wide variety of opportunities Beanstalk has to compete with for cred
 
 ### Low Friction
 
-Minimizing the cost of using Beans and barriers to the [Farm](broken-reference) maximizes utility for users and appeal to creditors. The [Depot](../farm/toolshed/depot.md) realizes the full benefits of composability on Arbitrum.&#x20;
+Minimizing the cost of using Beans and barriers to the [Farm](../farm/overview.md) maximizes utility for users and appeal to creditors. The [Depot](../farm/toolshed/depot.md) realizes the full benefits of composability on Arbitrum.&#x20;
 
 The [FIFO](../protocol/glossary.md#fifo) Pod Harvest schedule allows smaller [Sowers](../farm/field.md) to participate in peg maintenance and decreases the benefit of large scale price manipulation. The combination of non-expiry, the FIFO Harvest schedule, transferability and a [liquid secondary market](../farm/toolshed/market.md) enables Sowers to Sow Beans as efficiently as possible.&#x20;
 

@@ -16,7 +16,7 @@ USDC from Fertilizer sales were custodied by the BCM between the beginning of th
 * [Snapshot Usage](bcm-process.md#snapshot-usage)
 * [BIP Proposal and Voting](bcm-process.md#bip-proposal-and-voting)
 * [BOP Proposal and Voting](bcm-process.md#bop-proposal-and-voting)
-* [BIR Proposal and Voting](bcm-process.md#bir-proposal-and-voting)
+* [BIR Proposal and Voting (archive)](bcm-process.md#bir-proposal-and-voting)
 * [Signer Best Practices](bcm-process.md#signer-best-practices)
 * [Signer Duties](bcm-process.md#signer-duties)
 * [Verifying and Signing Transactions](bcm-process.md#verifying-and-signing-transactions)
@@ -34,7 +34,7 @@ Upgrades should only be executed after a proposal has passed and Signers have ma
 
 If a Stalkholder wants to propose a BIP, they can create a pull request to the [Beanstalk GitHub repo](https://github.com/BeanstalkFarms/Beanstalk) and begin a formal proposal process outlined in the [#bip-proposal-process](bcm-process.md#bip-proposal-process "mention") section.
 
-The BCM also executes the will of the [Beanstalk Immunefi Committee (BIC)](bic-process.md) as determined by Beanstalk Immunefi Responses (BIRs). See [#bir-proposal-and-voting](bcm-process.md#bir-proposal-and-voting "mention").
+Under the former Immunefi program, the BCM also executed the will of the [Beanstalk Immunefi Committee (BIC)](bic-process.md) as determined by Beanstalk Immunefi Responses (BIRs). See [#bir-proposal-and-voting](bcm-process.md#bir-proposal-and-voting "mention").
 
 The following functions are only callable from the owner address:
 
@@ -140,7 +140,11 @@ If at the end of the Voting Period:
 * Less than or equal to 25% of the total outstanding Stalk, plus the amount of Stalk voting Against, is voting For, it fails, or
 * More than 25% of the total outstanding Stalk, plus the amount of Stalk voting Against, is voting For, or more than half of total outstanding Stalk is voting For, it passes.
 
-## BIR Proposal and Voting
+## BIR Proposal and Voting <a href="#bir-proposal-and-voting" id="bir-proposal-and-voting"></a>
+
+{% hint style="info" %}
+**Historical record.** This process belonged to the former Immunefi program. [EBIP-24](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/blob/master/bip/ebip/ebip-24-migrate-bug-bounty-to-sherlock.md) moved the bug bounty program to [Sherlock](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69). The Sherlock program page describes how the BCM determines rewards now.
+{% endhint %}
 
 The BIC determines the categorization and payout of bug bounties in accordance with the [Immunefi Bug Bounty Program](https://immunefi.com/bounty/beanstalk/) approved by the Beanstalk DAO. The BCM executes the will of the BIC as determined by BIRs.
 
@@ -192,7 +196,7 @@ As soon as possible after the Voting Period:
 
 A Signer shall lose their role on the BCM (by the remaining Signers removing them) if they:
 
-* Act against Stalkholders' off-chain voting (or the BIC's off-chain voting in the case of BIRs);
+* Act against Stalkholders' off-chain voting (or, under the former Immunefi program, the BIC's off-chain voting in the case of BIRs);
 * Do not follow best practices outlined in the [#signer-best-practices](bcm-process.md#signer-best-practices "mention") section; or
 * Get through 2 votes without performing any of their Signer duties.
 

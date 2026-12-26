@@ -30,7 +30,7 @@ The Sun uses deltaB to determine how to change the Bean supply and [Soil](../far
 
 Beanstalk uses [the Silo](../farm/silo/), the Beanstalk DAO, to create a robust decentralized governance mechanism. Farmers can earn yield from passive participation in Beanstalk governance by Depositing assets on the [Deposit Whitelist](../farm/silo/#deposit-whitelist) in the Silo to receive Stalk and Seeds.
 
-Stalkholders can submit and vote on [Beanstalk Improvement Proposals](broken-reference/) (BIPs) and collect a portion of Bean supply increases. A diverse community of Stalkholders creates decentralization.
+Stalkholders can submit and vote on [Beanstalk Improvement Proposals](../governance/proposals.md#bip) (BIPs) and collect a portion of Bean supply increases. A diverse community of Stalkholders creates decentralization.
 
 To encourage consistent security:
 

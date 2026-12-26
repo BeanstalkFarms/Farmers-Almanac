@@ -12,7 +12,7 @@ This page is a comprehensive overview of all proposals types in Beanstalk-relate
 * [Beanstalk Operations Proposal](proposals.md#bop) (BOP)
 * [Beanstalk Farms Committee Proposal](proposals.md#bfcp) (BFCP)
 * [Beanstalk Farms Budget Proposal](proposals.md#bfbp) (BFBP)
-* [Beanstalk Immunefi Response](proposals.md#bir) (BIR)
+* [Beanstalk Immunefi Response](proposals.md#bir) (BIR, archive)
 * [Bean Sprout Proposal](proposals.md#bsp) (BSP)
 * [BeaNFT Proposal](proposals.md#bnp) (BNP)
 
@@ -177,6 +177,10 @@ A BFBP-C passes if at the end of the Voting Period there are at least 3 votes Fo
 A BFBP-C is not required for payments valued at less than or equal to 25,000 Beans or USDC.
 
 ## Beanstalk Immunefi Response <a href="#bir" id="bir"></a>
+
+{% hint style="info" %}
+**Historical record.** BIRs belonged to the former Immunefi program. [EBIP-24](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/blob/master/bip/ebip/ebip-24-migrate-bug-bounty-to-sherlock.md) moved the bug bounty program to [Sherlock](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69). The rules below are kept for reference.
+{% endhint %}
 
 Beanstalk Immunefi Responses, or BIRs, are responses to bug reports on [Immunefi](https://immunefi.com/). Only BIC members can propose and vote on BIRs and each member has 1 vote. Any BIC member can vote For or Against.
 
